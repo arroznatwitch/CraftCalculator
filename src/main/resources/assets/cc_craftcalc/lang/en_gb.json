@@ -6,5 +6,5 @@
   "craftcalculator.error.no_recipe": "This item does not have an available craft.",
   "craftcalculator.result.header": "Required items for %s x %s",
   "craftcalculator.group.any_wood_log": "Any Wood Log",
-  "craftcalculator.group.any_wood": "Any Wood",
+  "craftcalculator.group.any_wood": "Any Wood"
 }
